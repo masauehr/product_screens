@@ -5,7 +5,8 @@
 `projects_index`（表形式の一覧）の画面版。
 
 ## 構成
-- `index.html` … 本体（1ファイル）。カードごとに `<iframe>`＋「開く ↗」リンク
+- `index.html` … 本体。カードごとに `<iframe>`＋「開く ↗」リンク（m5_mini_weather のみ実機写真 `images/m5_mini_weather.jpg` を表示）
+- `images/` … iframeの代わりに使う写真
 
 ## 更新方法
 1. `index.html` にカード（`<article class="card">`）を追加・削除する
